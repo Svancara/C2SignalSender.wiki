@@ -45,6 +45,9 @@ or this (in Sublime):
 
 Great!
 
-One time task: enter your 
+You need to finish a setup now: 
+* enter your Collective2 trading system id instead of ```11111111``` in this line: '''<systemid>11111111</systemid>''' 
+* enter your Collective2 Data Services Password instead of ```YOUR_C2DS_PASSWORD``` in this line:
+<password>YOUR_C2DS_PASSWORD</password>
 
 
