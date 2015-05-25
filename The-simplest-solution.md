@@ -62,9 +62,9 @@ You need to finish a setup now:
 
 ([What Is The C2 Data Services (C2DS) Password?](https://collective2.zendesk.com/hc/en-us/articles/203005734-What-is-the-C2-Data-Services-C2DS-password-))
 
-For example, if your trading system ID is `987654321` and your C2DS pasword is `grhx_1234`, the desired result is:
+For example, if your trading system ID is `123456789` and your C2DS pasword is `grhx_1234`, the desired result is:
 
-`<systemid>987654321</systemid>`
+`<systemid>123456789</systemid>`
 
 `<password>grhx_1234</password>`
 
