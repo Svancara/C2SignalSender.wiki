@@ -70,7 +70,7 @@ OK.
 
 You can enter your trading signals now. 
 
-Each signal is on its own line which starts by `<signal' and ends with '/>' 
+Each signal is on its own line which starts by `<signal` and ends with `/>` 
 
 See current lines as examples.
 
