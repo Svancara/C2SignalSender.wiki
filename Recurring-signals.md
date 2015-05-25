@@ -49,7 +49,7 @@ You can also start Notepad at first and open the file from it. Just be aware tha
 
 You will see this:
 
-![Xml in Notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Recurring/xml_in_notepad.png)
+![Xml in Notepad](https://github.com/Svancara/C2SignalSender/raw/master/Recurring/Pictures/xml_in_notepad.png)
 
 or this (in PsPad):
 
