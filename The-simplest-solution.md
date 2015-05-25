@@ -35,19 +35,28 @@ You can also start Notepad at first and open the file from it. Just be aware tha
 ![Open from Notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad2.png)
 
 You will see this:
+
 ![Xml in Notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/xml_in_notepad.png)
 
 or this (in PsPad):
+
 ![Xml in PsPad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/xml_in_pspad.png)
 
 or this (in Sublime):
+
 ![Xml in Sublime](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/xml_in_sublime.png)
 
 Great!
 
 You need to finish a setup now: 
-* enter your Collective2 trading system id instead of ```11111111``` in this line: '''<systemid>11111111</systemid>''' 
-* enter your Collective2 Data Services Password instead of ```YOUR_C2DS_PASSWORD``` in this line:
-<password>YOUR_C2DS_PASSWORD</password>
+* enter your Collective2 trading system id instead of `11111111` in this line: `<systemid>11111111</systemid>`
+* enter your Collective2 Data Services Password instead of `YOUR_C2DS_PASSWORD` in this line:
+`<password>YOUR_C2DS_PASSWORD</password>`
+
+For example:
+`<systemid>987654321</systemid>`
+`<password>My_secret_password_123</password>`
+
+
 
 
