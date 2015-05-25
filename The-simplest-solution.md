@@ -9,7 +9,7 @@ Link #1: [signals_to_c2.xml](https://github.com/Svancara/C2SignalSender/raw/mast
 
 Link #2: [signals_to_c2.xsl](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/signals_to_c2.xsl)
 
-* Start your Internet Explorer or Firefox and enter to the address bar:
+* Start your Internet Explorer or Firefox and enter the following text to the address bar:
 
 `file://C:/SignalsToCollective2/signals_to_c2.xml`
 
@@ -18,6 +18,7 @@ Link #2: [signals_to_c2.xsl](https://github.com/Svancara/C2SignalSender/raw/mast
 ![signal_sender_example](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/signal_sender_example.png)
 
 * Try to click on signals links. You should see this:
+
 ![signal_sender_example2](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/signal_sender_example2.png)
 
 OK. It works as expected.
@@ -26,11 +27,12 @@ OK. It works as expected.
 
 Your signals data are in the `signals_to_c2.xml` file. You need to edit it using a "plain text" editor like Notepad, PsPad, Sublime and similar. **WordPad or Word can't be used!**
 
-Open it in the Notepad. The easiest is to right click on the file and use Open with -> Notepad:
+Open the `signals_to_c2.xml` file in Notepad. 
+The easiest is to right click the file and use Open with -> Notepad:
 
 ![Open with notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad.png)
 
-You can also start Notepad at first and open the file from it. Just be aware that Notepad does not show you XML files. You need to select "All files" in the Open dialog:
+You can also start Notepad at first and open the file from it. Just be aware that Notepad does not show XML files by default. You need to select "All files" in the Open dialog:
 
 ![Open from Notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad2.png)
 
@@ -58,21 +60,27 @@ You need to finish a setup now:
 
 ([What Is The C2 Data Services (C2DS) Password?](https://collective2.zendesk.com/hc/en-us/articles/203005734-What-is-the-C2-Data-Services-C2DS-password-))
 
-Example:
+For example, if your trading system ID is `987654321` and your C2DS pasword is `grhx_1234`, the desired result is:
+
 `<systemid>987654321</systemid>`
-`<password>My_secret_password_123</password>`
+
+`<password>grhx_1234</password>`
 
 OK. 
 
-You can enter your trading signals. Each signal has its own line which starts by `<signal' and ends with '/>' 
+You can enter your trading signals now. 
+
+Each signal is on its own line which starts by `<signal' and ends with '/>' 
 
 See current lines as examples.
 
-Save the XML file and enter `file://C:/SignalsToCollective2/signals_to_c2.xml` in your browser address bar.
+Save the file and enter `file://C:/SignalsToCollective2/signals_to_c2.xml` in your browser address bar.
 
 You will see a page with your signals. You can send signals to your Collective2 trading system from it. Just click on links. 
 
+You will see something like this (errors are intentional): 
+
+![signals sent](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/signals_to_c2_ie_01.png)
+
+
 Happy trading!
-
-
-
