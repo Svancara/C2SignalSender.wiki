@@ -14,7 +14,7 @@ This solution prepares a "parked-until" signals which can be sent to Collective2
 
 You can download all files from this repository using the "Download ZIP" button from the [main page](https://github.com/Svancara/C2SignalSender) and extract those files to the `C:\SignalsToCollective2` folder or you can right-click folowing links and use "Save link as...":
 
-Link #1: [signals_to_c2_recurring.xml](https://github.com/Svancara/C2SignalSender/raw/master/Recurring/ signals_to_c2_recurring.xml)
+Link #1: [signals_to_c2_recurring.xml](https://github.com/Svancara/C2SignalSender/raw/master/Recurring/signals_to_c2_recurring.xml)
 
 Link #2: [signals_to_c2_recurring.xsl](https://github.com/Svancara/C2SignalSender/raw/master/Recurring/signals_to_c2_recurring.xsl)
 
