@@ -13,7 +13,7 @@ You can download all files from this repository using the "Download ZIP" button 
 
 `file://C:/SignalsToCollective2/signals_to_c2.xml`
 
-* You should see following page:
+* You should see this page:
 
 ![signal_sender_example](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/signal_sender_example.png)
 
