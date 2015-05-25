@@ -5,9 +5,9 @@
 
 You can download all files from this repository using the "Download ZIP" button and extract those files to the `C:\SignalsToCollective2` folder or you can right-click folowing links and use "Save link as..." (save them to the `C:\SignalsToCollective2` folder):
 
-[signals_to_c2.xml](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/signals_to_c2.xml)
+Link #1: [signals_to_c2.xml](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/signals_to_c2.xml)
 
-[signals_to_c2.xsl](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/signals_to_c2.xsl)
+Link #2: [signals_to_c2.xsl](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/signals_to_c2.xsl)
 
 * Start your Internet Explorer or Firefox and enter to the address bar:
 
