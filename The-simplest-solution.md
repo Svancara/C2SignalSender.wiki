@@ -11,7 +11,7 @@ You can download all files from this repository using the "Download ZIP" button 
 
 * Start your Internet Explorer or Firefox and enter to the address bar:
 
-file://C:/SignalsToCollective2/signals_to_c2.xml
+`file://C:/SignalsToCollective2/signals_to_c2.xml`
 
 * You should see following page:
 
