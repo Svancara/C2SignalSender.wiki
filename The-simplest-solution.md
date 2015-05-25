@@ -51,10 +51,12 @@ Great!
 You need to finish a setup now: 
 * enter your Collective2 trading system ID instead of `11111111` in this line: `<systemid>11111111</systemid>`
 
+([How Do I Find My System ID?](https://collective2.zendesk.com/hc/en-us/articles/203159220-How-do-I-find-my-system-ID-))
+
 * enter your Collective2 Data Services Password instead of `YOUR_C2DS_PASSWORD` in this line:
 `<password>YOUR_C2DS_PASSWORD</password>`
-[How Do I Find My System ID?](https://collective2.zendesk.com/hc/en-us/articles/203159220-How-do-I-find-my-system-ID-)
-[What Is The C2 Data Services (C2DS) Password?](https://collective2.zendesk.com/hc/en-us/articles/203005734-What-is-the-C2-Data-Services-C2DS-password-)
+
+([What Is The C2 Data Services (C2DS) Password?](https://collective2.zendesk.com/hc/en-us/articles/203005734-What-is-the-C2-Data-Services-C2DS-password-))
 
 For example:
 `<systemid>987654321</systemid>`
