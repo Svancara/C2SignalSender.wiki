@@ -1,6 +1,6 @@
 # Overview
 
-If you want to create several recurring signals from the one signal specification, you can try this solution.
+If you want to create several recurring signals from one signal specification, you can try this solution.
 
 You can specify start date, trades entry and exit times and a number of days the signals should be generated for.
 
