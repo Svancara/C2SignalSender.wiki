@@ -30,7 +30,7 @@ OK. It works as expected.
 Your signals data are in the `signals_to_c2.xml` file. You need to edit it using a "plain text" editor like Notepad, PsPad, Sublime and similar. **WordPad or Word can't be used!**
 
 Open the `signals_to_c2.xml` file in Notepad. 
-The easiest is to right click the file and use Open with -> Notepad:
+The easiest way is to right click the file and use Open with -> Notepad:
 
 ![Open with notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad.png)
 
