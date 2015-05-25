@@ -2,9 +2,9 @@
 
 If you want to create several recurring signals from one signal specification, you can try this solution.
 
-You can specify start date, trades entry and exit times and a number of days the signals should be generated for.
+You can specify start date, trades entry times, trades exit times and a number of days the signals should be generated for.
 
-This solution prepares a "parked-until" signals which can be sent to Collective2 then.
+This solution prepares a set of "parked-until" signals which can be sent to Collective2 then.
 
 
 # Setup
@@ -12,7 +12,7 @@ This solution prepares a "parked-until" signals which can be sent to Collective2
 * Create a folder `SignalsToCollective2` on your hard disk C:
 * We need two files from the "Recurring" folder of this repository: `signals_to_c2_recurring.xml` and ` signals_to_c2_recurring.xsl`.
 
-You can download all files from this repository using the "Download ZIP" button from the [main page](https://github.com/Svancara/C2SignalSender) and extract those files to the `C:\SignalsToCollective2` folder or you can right-click folowing links and use "Save link as...":
+You can download all files from this repository using the "Download ZIP" button from the [main page](https://github.com/Svancara/C2SignalSender) and extract those files to the `C:\SignalsToCollective2` folder or you can right-click following links and use "Save link as...":
 
 Link #1: [signals_to_c2_recurring.xml](https://github.com/Svancara/C2SignalSender/raw/master/Recurring/signals_to_c2_recurring.xml)
 
@@ -82,6 +82,17 @@ OK.
 You can enter your trading signals now. 
 
 Each signal is on its own line which starts by `<signal` and ends with `/>` 
+
+Change date and times for "parked-until" information in lines:
+* `<startDate>2015-06-01</startDate>`
+* `<entryTime>15:30:00</entryTime>`
+* `<exitTime>21:45:00</exitTime>`
+
+and determine a number of days for which signals will be generated in the line:
+`<repeat>3</repeat>`
+
+
+
 
 See current lines as examples.
 
