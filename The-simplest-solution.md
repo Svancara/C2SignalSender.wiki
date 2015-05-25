@@ -26,11 +26,11 @@ OK. It works as expected.
 
 Your signals data are in the `signals_to_c2.xml` file. We need to edit it using a "plain text" editor like Notepad, PsPad, Sublime and similar. **WordPad or Word can't be used!**
 
-Open it in the Notepad. The easiest is to right click on the file and use "Open with" -> Notepad:
+Open it in the Notepad. The easiest is to right click on the file and use Open with -> Notepad:
 
 ![Open with notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad.png)
 
-You can also start Notepad at first and open the file form it. Just be aeare that Notepad does not show you XML files. You need to select "All files" in the Open file dialog:
+You can also start Notepad at first and open the file from it. Just be aeare that Notepad does not show you XML files. You need to select "All files" in the Open file dialog:
 
 ![Open from Notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad2.png)
 
