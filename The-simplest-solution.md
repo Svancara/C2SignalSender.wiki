@@ -1,3 +1,5 @@
+# Setup
+
 * Create a folder `SignalsToCollective2` on your hard disk C:
 * We need two files from the "Simplest" folder of this repository: `signals_to_c2.xml` and `signals_to_c2.xsl`.
 
@@ -20,5 +22,16 @@ file://C:/SignalsToCollective2/signals_to_c2.xml
 
 OK. It works as expected.
 
+# Usage
+
+Your signals data are in the `signals_to_c2.xml` file.
+
+Open it in the Notepad. The easiest is to right click on the file and use "Open with" -> Notepad:
+
+![Open with notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad.png)
+
+You can also start Notepad at first and open the file form it. Just be aeare that Notepad does not show you XML files. You need to select "All files" in the Open file dialog:
+
+![Open from Notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad2.png)
 
 
