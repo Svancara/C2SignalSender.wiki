@@ -58,10 +58,21 @@ You need to finish a setup now:
 
 ([What Is The C2 Data Services (C2DS) Password?](https://collective2.zendesk.com/hc/en-us/articles/203005734-What-is-the-C2-Data-Services-C2DS-password-))
 
-For example:
+Example:
 `<systemid>987654321</systemid>`
 `<password>My_secret_password_123</password>`
 
+OK. 
+
+You can enter your trading signals. Each signal has its own line which starts by `<signal' and ends with '/>' 
+
+See current lines as examples.
+
+Save the XML file and enter `file://C:/SignalsToCollective2/signals_to_c2.xml` in your browser address bar.
+
+You will see a page with your signals. You can send signals to your Collective2 trading system from it. Just click on links. 
+
+Happy trading!
 
 
 
