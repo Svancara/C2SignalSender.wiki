@@ -30,7 +30,7 @@ Open it in the Notepad. The easiest is to right click on the file and use Open w
 
 ![Open with notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad.png)
 
-You can also start Notepad at first and open the file from it. Just be aware that Notepad does not show you XML files. You need to select "All files" in the Open file dialog:
+You can also start Notepad at first and open the file from it. Just be aware that Notepad does not show you XML files. You need to select "All files" in the Open dialog:
 
 ![Open from Notepad](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/open_xml_with_notepad2.png)
 
