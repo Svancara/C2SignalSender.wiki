@@ -17,3 +17,7 @@ file://C:/SignalsToCollective2/signals_to_c2.xml
 * Try to click on signals links. You should see following page:
 ![signal_sender_example2](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/signal_sender_example2.png)
 
+OK. It works as expected.
+
+
+
