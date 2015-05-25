@@ -18,7 +18,7 @@ Link #1: [signals_to_c2_recurring.xml](https://github.com/Svancara/C2SignalSende
 
 Link #2: [signals_to_c2_recurring.xsl](https://github.com/Svancara/C2SignalSender/raw/master/Recurring/signals_to_c2_recurring.xsl)
 
-(Save both files to the `C:\SignalsToCollective2` folder.)
+(Save both files to the `C:\SignalsToCollective2` folder. Make sure that saved files have XML and XSL extensions.)
 
 * Start your Internet Explorer or Firefox and enter the following text to the address bar:
 
