@@ -3,7 +3,7 @@
 * Create a folder `SignalsToCollective2` on your hard disk C:
 * We need two files from the "Simplest" folder of this repository: `signals_to_c2.xml` and `signals_to_c2.xsl`.
 
-You can download all files from this repository using the "Download ZIP" button and extract those files to the `C:\SignalsToCollective2` folder or you can right-click folowing links and use "Save link as...":
+You can download all files from this repository using the "Download ZIP" button and extract those files to the `C:\SignalsToCollective2` folder or you can right-click folowing links and use "Save link as..." (save them to the `C:\SignalsToCollective2` folder):
 
 [signals_to_c2.xml](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/signals_to_c2.xml)
 
