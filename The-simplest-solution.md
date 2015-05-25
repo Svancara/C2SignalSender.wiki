@@ -14,7 +14,7 @@ file://C:/SignalsToCollective2/signals_to_c2.xml
 * You should see following page:
 ![signal_sender_example](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/signal_sender_example.png)
 
-* Try to click on signals links. You should see following page:
+* Try to click on signals links:
 ![signal_sender_example2](https://github.com/Svancara/C2SignalSender/raw/master/Simplest/Pictures/signal_sender_example2.png)
 
 OK. It works as expected.
