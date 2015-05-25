@@ -24,7 +24,7 @@ OK. It works as expected.
 
 # Usage
 
-Your signals data are in the `signals_to_c2.xml` file. We need to edit it using a "plain text" editor like Notepad, PsPad, Sublime and similar. **WordPad or Word can't be used!**
+Your signals data are in the `signals_to_c2.xml` file. You need to edit it using a "plain text" editor like Notepad, PsPad, Sublime and similar. **WordPad or Word can't be used!**
 
 Open it in the Notepad. The easiest is to right click on the file and use Open with -> Notepad:
 
