@@ -23,7 +23,7 @@ Lines should look like this one:
 If it looks good, you can run the `signals_to_c2_curl.bat` command file. 
 It sends signals to Collective2 and stores Collective2 responses to files like `c2_response_ABAX_BTO_6.txt`.
 
-* The `run.bat` does both steps (transform and run) and collects all responses to the `c2_responses.txt` file.
+* `run.bat` does both steps (transform and run) and collects all responses to the `c2_responses.txt` file.
 
 
 Happy trading!
