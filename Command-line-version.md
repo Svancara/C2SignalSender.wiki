@@ -4,7 +4,7 @@ This is just a quick experiment.
 
 * Download [Microsoft's MSXSL tool](http://www.microsoft.com/en-us/download/confirmation.aspx?id=21714) to the same directory.
 
-* Install [CURL](http://www.confusedbycode.com/curl) for Windows.
+* Install [CURL for Windows](http://www.confusedbycode.com/curl).
  
 * Download all files from the `CommandLine` folder of this repository to the `SignalsToCollective2` folder.
 
