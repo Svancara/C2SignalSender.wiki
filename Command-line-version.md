@@ -9,9 +9,10 @@ This is just a quick experiment.
 * Download all files from the `CommandLine` folder of this repository to the `SignalsToCollective2` folder.
 
 * Modify `signals_to_c2.xml`: 
-- enter your C2DS password, 
-- enter your COllective2 trading system ID 
-- if CURL not on the system path, enter the path in this line: `<curlpath>CURL.EXE</curlpath>`
+
+1. enter your C2DS password
+2. enter your COllective2 trading system ID
+3. if CURL not on the system path, enter the path in this line: `<curlpath>CURL.EXE</curlpath>`
 
 * Run `transform.bat`. This transformation creates `signals_to_c2_curl.bat`. Review this new file if it looks ok.
 
