@@ -20,7 +20,8 @@ Lines should look like this one:
 
 `CURL.EXE "https://www.collective2.com/cgi-perl/signal.mpl?cmd=signal&systemid=11111111&pw=YOUR_C2DS_PASSWORD&symbol=ABAX&action=BTO&quant=30&instrument=stock" -o c2_response_ABAX_BTO_6.txt`
 
-If it looks good, run `signals_to_c2_curl.bat`. It sends signals to Collective2 and stores Collective2 responses to files like `c2_response_ABAX_BTO_6.txt`.
+If it looks good, you can run the `signals_to_c2_curl.bat` command file. 
+It sends signals to Collective2 and stores Collective2 responses to files like `c2_response_ABAX_BTO_6.txt`.
 
 * The `run.bat` does both steps (transform and run) and collects all responses to the `c2_responses.txt` file.
 
