@@ -8,24 +8,23 @@ This is just a quick experiment.
  
 * Download all files from the `CommandLine` folder of this repository to the `SignalsToCollective2` folder.
 
-* Modify `signals_to_c2.xml`: 
+* Modify 3 elements in `signals_to_c2.xml`:
 
-1. enter your C2DS password
-2. enter your COllective2 trading system ID
-3. if CURL not on the system path, enter the path in this line: `<curlpath>CURL.EXE</curlpath>`
+1. Enter your C2DS password
+2. Enter your Collective2 trading system ID
+3. If CURL is not on the system path, enter the path in this line: `<curlpath>CURL.EXE</curlpath>`
 
-* Run `transform.bat`. This transformation creates `signals_to_c2_curl.bat`. Review this new file if it looks ok.
+* Run `transform.bat`. This transformation creates `signals_to_c2_curl.bat`. Review this new file if it looks fine.
 
-Lines should look like this:
+Lines should look like this one:
 
 `CURL.EXE "https://www.collective2.com/cgi-perl/signal.mpl?cmd=signal&systemid=11111111&pw=YOUR_C2DS_PASSWORD&symbol=ABAX&action=BTO&quant=30&instrument=stock" -o c2_response_ABAX_BTO_6.txt`
 
-If it looks good, run `signals_to_c2_curl.bat`. 
-
-It sends signals to Collective2 and stores Collective2 responses in files like `c2_response_ABAX_BTO_6.txt`.
+If it looks good, run `signals_to_c2_curl.bat`. It sends signals to Collective2 and stores Collective2 responses to files like `c2_response_ABAX_BTO_6.txt`.
 
 * The `run.bat` does both steps (transform and run) and collects all responses to the `c2_responses.txt` file.
 
 
+Happy trading!
 
 
