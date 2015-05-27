@@ -83,6 +83,8 @@ You can enter your trading signals now.
 
 Each signal is on its own line which starts by `<signal` and ends with `/>` 
 
+See current lines as examples.
+
 Change date and times for "parked-until" information in lines:
 * `<startDate>2015-06-01</startDate>`
 * `<entryTime>15:30:00</entryTime>`
@@ -91,10 +93,6 @@ Change date and times for "parked-until" information in lines:
 and determine a number of days for which signals will be generated in the line:
 `<repeat>3</repeat>`
 
-
-
-
-See current lines as examples.
 
 Save the file and enter `file://C:/SignalsToCollective2/signals_to_c2_recurring.xml` in your browser address bar.
 
